@@ -25,6 +25,10 @@ Standard tools used (available on all systems):
 - Files stored in repos **without** dots are symlinked to `$HOME` **with** dots
 - Alternatively, use the `-p` flag to store files **with** dots in the repo
 - Directory trees are recreated and files underneath are symlinked
+- Repository metadata files at the top level of a repo (`CLAUDE.md`,
+  `README.md`, `LICENSE`) are never symlinked; the same names in
+  subdirectories are symlinked normally (edit `IGNORE_FILES` in the script
+  to change the list)
 - Manage multiple repos (public dotfiles, private configs, etc.)
 
 ## Usage
